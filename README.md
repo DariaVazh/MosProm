@@ -93,7 +93,7 @@ The developed solution focuses on seamless open data integration, user-friendly 
 - [Daria Vazhova](https://github.com/DariaVazh)
 - [Alina Ershova](https://github.com/AlinaErshova1)
 - Yana Reuchenko
-- [Sofya Shashina] (https://github.com/Shaashkina)
+- [Sofya Shashina](https://github.com/Shaashkina)
 
 ## License
 
